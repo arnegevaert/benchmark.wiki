@@ -30,3 +30,8 @@ See also: Sanity Checks for Saliency Maps (https://arxiv.org/abs/1810.03292)
 
 # Shared
 ## Stability (all)
+W.r.t. hyperparameters: output should change as little as possible if hyperparameters are varied
+
+## Scalability (all)
+- [ ] w.r.t. input dimensionality: measure execution time per sample for varying dimensionality
+- [ ] w.r.t. amount of explanations: measure execution time per sample for varying total amount of samples (some methods require training a model once that can be re-used for multiple explanations)
