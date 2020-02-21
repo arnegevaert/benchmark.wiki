@@ -2,7 +2,7 @@
 ## Accuracy
 Given (partial) ground truth about feature importances, FA method should match this ground truth as well as possible. This can be measured in several ways:
 - [ ] using adversarial examples:
-  - Generate (localized) adversarial noise to change the output of the model
+  - Generate (localized https://arxiv.org/abs/1801.02608) adversarial noise to change the output of the model
   - Calculate feature attribution on adversarial example
   - Feature attribution should correlate with adversarial noise
 - [ ] using synthetic data:
