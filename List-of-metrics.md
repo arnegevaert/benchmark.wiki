@@ -15,8 +15,8 @@ Given (partial) ground truth about feature importances, FA method should match t
 
 ## Sensitivity/input invariance
 Noise/constant shifts in input that don't change the model output should not change the attribution.
-- [ ] Add uniform noise to image and measure change in attribution
-- [ ] Add constant mean shift to image and measure change in attribution
+- [x] Add uniform noise to image and measure change in attribution
+- [x] Add constant mean shift to image and measure change in attribution
 
 ## Dependence on model parameters
 See also: Sanity Checks for Saliency Maps (https://arxiv.org/abs/1810.03292)
