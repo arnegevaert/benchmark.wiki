@@ -12,10 +12,10 @@
 - [ ] Simple Taylor Decomposition (http://arxiv.org/abs/1706.07979)
 - [ ] Deep Taylor Decomposition (http://arxiv.org/abs/1512.02479)
 - [ ] MFI (http://arxiv.org/abs/1611.07567)
-- [ ] Grad-CAM (https://arxiv.org/abs/1610.02391)
-- [ ] Guided Backprop (https://arxiv.org/abs/1412.6806)
-- [ ] Occlusion (https://arxiv.org/abs/1311.2901)
-- [ ] DeConvNet (https://arxiv.org/abs/1311.2901)
+- [ ] Grad-CAM (https://arxiv.org/abs/1610.02391) **(Coming to Captum)**
+- [ ] Guided Backprop (https://arxiv.org/abs/1412.6806) **(Coming to Captum)**
+- [ ] Occlusion (https://arxiv.org/abs/1311.2901) **(Coming to Captum)**
+- [ ] DeConvNet (https://arxiv.org/abs/1311.2901) **(Coming to Captum)**
 - [ ] PatternNet/PatternAttribution (http://arxiv.org/abs/1705.05598)
 - [ ] Layer-Wise Relevance Propagation (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140)
 - [ ] XRAI (https://arxiv.org/abs/1906.02825)
