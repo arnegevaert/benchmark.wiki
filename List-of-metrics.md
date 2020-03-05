@@ -1,14 +1,14 @@
 # Feature Attribution specific
 ## Accuracy
 Given (partial) ground truth about feature importances, FA method should match this ground truth as well as possible. This can be measured in several ways:
-- [ ] using adversarial examples:
+### Using adversarial examples:
   - Generate (localized https://arxiv.org/abs/1801.02608) adversarial noise to change the output of the model
   - Calculate feature attribution on adversarial example
   - Feature attribution should correlate with adversarial noise
-- [ ] using synthetic data:
+### Using synthetic data:
   - Generate dataset where parts of input cause the output label, other parts are noise
   - Feature attribution should match these parts
-- [ ] using model masking:
+### Using model masking:
   - Create a model on an existing dataset that only looks at part of the input
   - Train it to predict a property that depends on ALL the remaining features (e.g. Y=1 iff ALL remaining features > 0.5)
   - Attribution should match exactly with the unmasked parts of the input, as the method by definition doesn't look at the masked parts, and needs ALL of the unmasked parts to accurately predict.
