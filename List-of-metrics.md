@@ -15,14 +15,14 @@ Given (partial) ground truth about feature importances, FA method should match t
 
 ## Sensitivity/input invariance
 Noise/constant shifts in input that don't change the model output should not change the attribution.
-- [x] Add uniform noise to image and measure change in attribution
-- [x] Add constant mean shift to image and measure change in attribution
+- Add uniform noise to image and measure change in attribution :heavy_check_mark: 
+- Add constant mean shift to image and measure change in attribution :heavy_check_mark: 
 
 ## Relevance
 Features that are deemed important should have a large influence on the model output.
 This can be quantified in multiple ways:
-- [x] Mask important features and measure output confidence decrease
-- [ ] Overlay important features on random background and measure confidence increase
+- Mask important features and measure output confidence decrease :heavy_check_mark: 
+- Overlay important features on random background and measure confidence increase
 
 ## Dependence on model parameters
 See also: Sanity Checks for Saliency Maps (https://arxiv.org/abs/1810.03292)
